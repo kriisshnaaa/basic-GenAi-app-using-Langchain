@@ -1,0 +1,8 @@
+python-dotenv
+streamlit
+ipykernel
+langchain_community
+bs4
+faiss-cpu
+langchain-ollama
+langchain_classic
